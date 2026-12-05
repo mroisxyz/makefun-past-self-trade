@@ -1,6 +1,6 @@
 import os
 
-ENTRY = """You're about to buy the top because a man in Discord called it "generational." He bought at 4 cents. You're at 41. Close the app."""
+ENTRY = """2:02 a.m., SOL at $198, 75x long, liquidation at $196.40. That's not a stop-loss, that's a countdown timer with a fee. You will not out-click the wick."""
 
 out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 os.makedirs(out, exist_ok=True)
